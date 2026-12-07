@@ -1,0 +1,25 @@
+# secrets
+openai_key.txt
+*.key
+.env
+**/.env
+# deps / build
+node_modules/
+dist/
+.venv/
+__pycache__/
+# reference clone (pinned via uv instead)
+vendor/
+.DS_Store
+.pytest_cache/
+# runtime traces (curated examples live in examples/traces/)
+backend/runs/*.jsonl
+# local notes and planning, not part of the project
+.claude/
+docs/
+reference/
+EXECUTION_PLAN.md
+projectidea.md
+writeup-storyline.txt
+frontend/assets/inspiration.png
+frontend/assets/styleguide.md

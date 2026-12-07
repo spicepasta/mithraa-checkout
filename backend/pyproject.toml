@@ -1,0 +1,26 @@
+[project]
+name = "ap2-checkout-demo"
+version = "0.1.0"
+description = "Agentic checkout demo on the AP2 protocol (v0.2)"
+requires-python = ">=3.11"
+dependencies = [
+    "ap2",
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "anthropic>=1.0",
+    "openai>=1.60",
+    "google-genai>=1.20",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "httpx>=0.27"]
+
+[tool.uv.sources]
+# Pinned to the commit verified in Week 1 (see EXECUTION_PLAN.md).
+ap2 = { git = "https://github.com/google-agentic-commerce/AP2", rev = "e1ea56db72a6385bce3e5c1112b3a56ce60acb43" }
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
